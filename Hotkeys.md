@@ -1,5 +1,3 @@
-# Hotkeys
-
 * Ctrl + S - Save selected preset
 * Ctrl + N - Create new preset
 * Ctrl + D - Delete selected preset
